@@ -1,0 +1,341 @@
+{
+  "generatedAt": "2026-07-30T21:58:18.6137157+03:00",
+  "tooling": {
+    "ffmpegVersion": "8.1.2-full_build-www.gyan.dev",
+    "ffprobeVersion": "8.1.2-full_build-www.gyan.dev",
+    "availability": "Installed through Windows Package Manager but not present on PATH; invoked from the package installation directory.",
+    "ffmpegBinary": "ffmpeg.exe",
+    "ffprobeBinary": "ffprobe.exe"
+  },
+  "sourceNamingMismatch": {
+    "videoNote": "The four supplied videos did not use the filenames described in the brief. They were mapped by content and retained under their original names.",
+    "videoMap": {
+      "exterior-day-original.mp4": "media-source/vr/VR Environment_Morning.mp4",
+      "exterior-night-original.mp4": "media-source/vr/VR Environment_Night.mp4",
+      "exterior-first-person-original.mp4": "media-source/vr/VR Environment_First person.mp4",
+      "interior-original.mp4": "media-source/vr/VR Interior Design.mp4"
+    },
+    "brandNote": "Only one transparent AURA lockup was supplied, rather than separate aura-logo.png and aura-icon.png files. Both production assets are pixel-preserving crops derived from that approved source.",
+    "brandSource": "brand-source/WhatsApp_Image_2026-06-13_at_5.23.41_PM-removebg-preview.png"
+  },
+  "inspection": {
+    "fivePointSampling": true,
+    "samplePositions": [
+      "start",
+      "25%",
+      "50%",
+      "75%",
+      "end"
+    ],
+    "denseTimelineSampling": true,
+    "temporaryFilesLocation": "Windows temporary directory outside the production website",
+    "findings": [
+      "The three exterior captures contained thin capture-edge artifacts; an 8 px border was removed from the day and night sources and a 4 px border from the smaller first-person source.",
+      "Each exterior capture contained a stationary Windows pointer at a source-specific coordinate. Small validated interpolation masks removed it from the production videos.",
+      "The interior source begins and ends on a fade to black and contains two intentional short black scene transitions. Only the boundary fades were trimmed.",
+      "The interior source intentionally contains AURA's interactive material-selection interface. The video preserves it because it demonstrates the product; the poster instead uses a later clean cinematic kitchen frame with the letterbox watermark and control bars cropped away.",
+      "No source contained player controls, filenames, or desktop chrome after the capture-edge cleanup."
+    ],
+    "fivePointSampleSeconds": {
+      "exterior-first-person": [
+        0.0,
+        7.6,
+        15.2,
+        22.8,
+        30.4
+      ],
+      "exterior-day": [
+        0.0,
+        12.3667,
+        24.7333,
+        37.1,
+        49.4667
+      ],
+      "exterior-night": [
+        0.0,
+        7.4833,
+        14.9667,
+        22.4333,
+        29.9167
+      ],
+      "interior-interactive": [
+        0.0,
+        54.9583,
+        109.9583,
+        164.9167,
+        219.875
+      ]
+    }
+  },
+  "sources": [
+    {
+      "key": "exterior-first-person",
+      "path": "media-source/vr/VR Environment_First person.mp4",
+      "sha256": "D7BFCB85B6A8F326A111FF1DD563EA1DC82B716E45DB29940D560E05B6716F14",
+      "bytes": 5013391,
+      "mib": 4.78,
+      "durationSeconds": 30.416667,
+      "width": 816,
+      "height": 480,
+      "displayAspectRatio": "17:10",
+      "frameRate": 60,
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audio": false
+    },
+    {
+      "key": "exterior-day",
+      "path": "media-source/vr/VR Environment_Morning.mp4",
+      "sha256": "80442AB357517EDCC612490C1BD494C15A400957AC0709F6F3A89DDDD463555B",
+      "bytes": 73632847,
+      "mib": 70.22,
+      "durationSeconds": 49.483333,
+      "width": 1866,
+      "height": 1096,
+      "displayAspectRatio": "933:548",
+      "frameRate": 60,
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audio": false
+    },
+    {
+      "key": "exterior-night",
+      "path": "media-source/vr/VR Environment_Night.mp4",
+      "sha256": "5A3AEEE9FEF3F7F9704545CABC139DCC2C13E635A1A237044F148BB0763D71CD",
+      "bytes": 25918592,
+      "mib": 24.72,
+      "durationSeconds": 29.933333,
+      "width": 1866,
+      "height": 1096,
+      "displayAspectRatio": "933:548",
+      "frameRate": 60,
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audio": false
+    },
+    {
+      "key": "interior-interactive",
+      "path": "media-source/vr/VR Interior Design.mp4",
+      "sha256": "37CE786E44038B79173D8B7B1D630A2995C2C247A96470894E8C456360E5FC6C",
+      "bytes": 250756246,
+      "mib": 239.14,
+      "durationSeconds": 219.925333,
+      "width": 1920,
+      "height": 1080,
+      "displayAspectRatio": "16:9",
+      "frameRate": 24,
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audio": {
+        "codec": "aac",
+        "channels": 2,
+        "sampleRateHz": 48000,
+        "bitRate": 320000
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "key": "exterior-day",
+      "path": "public/media/vr/exterior-day.mp4",
+      "sourceKey": "exterior-day",
+      "bytes": 17897201,
+      "mib": 17.07,
+      "durationSeconds": 49.5,
+      "width": 1234,
+      "height": 720,
+      "displayAspectRatio": "617:360",
+      "frameRate": 30,
+      "videoCodec": "h264",
+      "profile": "High",
+      "pixelFormat": "yuv420p",
+      "audio": false,
+      "fastStart": true,
+      "preset": "slow",
+      "crf": 25,
+      "compressionRatio": 4.11,
+      "sizeReductionPercent": 75.69,
+      "processing": "8 px capture-border crop, 30 fps conversion, pointer removal, Lanczos downscale to 720 px height"
+    },
+    {
+      "key": "exterior-night",
+      "path": "public/media/vr/exterior-night.mp4",
+      "sourceKey": "exterior-night",
+      "bytes": 23932920,
+      "mib": 22.82,
+      "durationSeconds": 29.933008,
+      "width": 1850,
+      "height": 1080,
+      "displayAspectRatio": "185:108",
+      "frameRate": 30,
+      "videoCodec": "h264",
+      "profile": "High",
+      "pixelFormat": "yuv420p",
+      "audio": false,
+      "fastStart": true,
+      "preset": "slow",
+      "crf": 23,
+      "x264Params": "aq-mode=3:aq-strength=0.9",
+      "compressionRatio": 1.08,
+      "sizeReductionPercent": 7.66,
+      "processing": "8 px capture-border crop, 30 fps conversion, pointer removal, dark-scene adaptive quantization"
+    },
+    {
+      "key": "exterior-first-person",
+      "path": "public/media/vr/exterior-first-person.mp4",
+      "sourceKey": "exterior-first-person",
+      "bytes": 4362818,
+      "mib": 4.16,
+      "durationSeconds": 30.433008,
+      "width": 808,
+      "height": 472,
+      "displayAspectRatio": "101:59",
+      "frameRate": 30,
+      "videoCodec": "h264",
+      "profile": "High",
+      "pixelFormat": "yuv420p",
+      "audio": false,
+      "fastStart": true,
+      "preset": "slow",
+      "crf": 24,
+      "compressionRatio": 1.15,
+      "sizeReductionPercent": 12.98,
+      "processing": "4 px capture-border crop, 30 fps conversion, pointer removal, no upscaling"
+    },
+    {
+      "key": "interior-interactive",
+      "path": "public/media/vr/interior-interactive.mp4",
+      "sourceKey": "interior-interactive",
+      "bytes": 27611486,
+      "mib": 26.33,
+      "durationSeconds": 218.5,
+      "sourceTrimSeconds": {
+        "start": 0.5,
+        "end": 219.0
+      },
+      "width": 1280,
+      "height": 720,
+      "displayAspectRatio": "16:9",
+      "frameRate": 24,
+      "videoCodec": "h264",
+      "profile": "High",
+      "pixelFormat": "yuv420p",
+      "audio": false,
+      "fastStart": true,
+      "preset": "medium",
+      "crf": 25,
+      "compressionRatio": 9.08,
+      "sizeReductionPercent": 88.99,
+      "processing": "Boundary-fade trim, Lanczos downscale to 1280x720, audio and timecode removal"
+    },
+    {
+      "key": "hero-loop",
+      "path": "public/media/vr/hero-loop.mp4",
+      "sourceKey": "exterior-day",
+      "bytes": 4910560,
+      "mib": 4.68,
+      "durationSeconds": 12.0,
+      "sourceSelectionSeconds": {
+        "start": 8.5,
+        "end": 21.5
+      },
+      "loopTransition": {
+        "type": "circular cross-dissolve",
+        "durationSeconds": 1.0,
+        "boundaryFrameSsim": 0.866114
+      },
+      "width": 1234,
+      "height": 720,
+      "displayAspectRatio": "617:360",
+      "frameRate": 30,
+      "videoCodec": "h264",
+      "profile": "High",
+      "pixelFormat": "yuv420p",
+      "audio": false,
+      "fastStart": true,
+      "preset": "slow",
+      "crf": 24,
+      "processing": "8 px capture-border crop, pointer removal, 30 fps conversion, Lanczos downscale, circular transition"
+    }
+  ],
+  "posters": [
+    {
+      "path": "public/media/vr/posters/hero.jpg",
+      "sourceKey": "hero-loop",
+      "timestampSeconds": 3.0,
+      "width": 1234,
+      "height": 720,
+      "bytes": 123458
+    },
+    {
+      "path": "public/media/vr/posters/exterior-day.jpg",
+      "sourceKey": "exterior-day",
+      "timestampSeconds": 48.6,
+      "width": 1234,
+      "height": 720,
+      "bytes": 133865
+    },
+    {
+      "path": "public/media/vr/posters/exterior-night.jpg",
+      "sourceKey": "exterior-night",
+      "timestampSeconds": 29.0,
+      "width": 1600,
+      "height": 934,
+      "bytes": 190034
+    },
+    {
+      "path": "public/media/vr/posters/exterior-first-person.jpg",
+      "sourceKey": "exterior-first-person",
+      "timestampSeconds": 28.4,
+      "width": 808,
+      "height": 472,
+      "bytes": 66142
+    },
+    {
+      "path": "public/media/vr/posters/interior-interactive.jpg",
+      "sourceKey": "interior-interactive",
+      "timestampSeconds": 138.5,
+      "sourceTimestampSeconds": 139.0,
+      "width": 992,
+      "height": 558,
+      "bytes": 50974,
+      "processing": "Clean cinematic yellow-kitchen frame; cropped to the source content area to remove the letterbox watermark and control bars while retaining a near-16:9 aspect ratio"
+    }
+  ],
+  "brandOutputs": [
+    {
+      "path": "public/brand/aura-logo.png",
+      "source": "brand-source/WhatsApp_Image_2026-06-13_at_5.23.41_PM-removebg-preview.png",
+      "width": 306,
+      "height": 120,
+      "bytes": 21675,
+      "processing": "Transparent pixel-preserving crop with breathing room"
+    },
+    {
+      "path": "public/brand/aura-icon.png",
+      "source": "brand-source/WhatsApp_Image_2026-06-13_at_5.23.41_PM-removebg-preview.png",
+      "width": 116,
+      "height": 116,
+      "bytes": 10162,
+      "processing": "Transparent pixel-preserving crop of the triangular mark, centered on a square canvas"
+    }
+  ],
+  "totals": {
+    "fourMainVideoBytes": 73804425,
+    "fourMainVideoMiB": 70.39,
+    "allFiveVideoBytes": 78714985,
+    "allFiveVideoMiB": 75.07,
+    "allFiveVideoDecimalMB": 78.71,
+    "posterBytes": 564473,
+    "posterMiB": 0.54,
+    "underHardLimit100MB": true,
+    "underPreferred80MiB": true
+  },
+  "qualityTradeoffs": [
+    "A full-height 1850x1080 CRF 24 daylight trial was 48,551,672 bytes, above the 12-25 MB target. The final daylight video therefore uses 1234x720 at CRF 25, one requested step higher, rather than exceeding CRF 27. This also keeps the complete suite below 80 decimal MB.",
+    "The night video remains at 1850x1080 and uses CRF 23 plus aq-mode 3 to protect gradients and shadow detail. Its modest 7.66% size reduction is intentional.",
+    "The first-person source is only 816x480. It was not upscaled, so it cannot reasonably reach the brief's approximate 15-30 MB range without wasting bytes.",
+    "A representative 30-second 1080p CRF 25 interior sample was 6,519,649 bytes and extrapolated to roughly 47.5 MB. The final 1280x720 version keeps the complete suite below 80 MiB while retaining readable material-selection detail.",
+    "The hero seam uses a one-second circular cross-dissolve. It is smooth and loop-safe, but the transition briefly blends two real frames from the same continuous source segment."
+  ]
+}
