@@ -33,21 +33,10 @@ npm run test
 npm run build
 ```
 
-## النشر على Vercel
+## سير العمل
 
-1. ارفع المستودع إلى GitHub أو GitLab أو Bitbucket.
-2. أنشئ مشروعًا جديدًا في Vercel واختر المستودع.
-3. اترك إعداد Framework على Next.js وأمر البناء على `npm run build`.
-4. أضف `NEXT_PUBLIC_SITE_URL=https://your-domain.example` في Production
-   Environment Variables.
-5. انشر المشروع، ثم اربط النطاق المخصص إن وُجد وأعد النشر بعد تحديث المتغير
-   إلى الرابط النهائي.
-
-يمكن أيضًا النشر من الطرفية بعد تسجيل الدخول:
-
-```powershell
-npx vercel --prod
-```
+هذا المشروع مضبوط للعمل المحلي فقط. تعليمات Windows الكاملة للتطوير والبناء
+والتشغيل المحلي موجودة في `README_LOCAL.md`.
 
 ## ملفات الوسائط
 
